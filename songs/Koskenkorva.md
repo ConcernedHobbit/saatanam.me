@@ -1,13 +1,11 @@
 ---
-title: Koskenkorva
+title: Ko-ko-ko-koskenkorva
 ---
 
-Asun Keeraavallaa
-Siellä ryyppyfrendin pussiin pilkkoo saa
-Asun Keeraavallaa
-Siellä ryyppyfrendin pussiin pilkkoo saa
-Asun Keeraavallaa
-Siellä ryyppyfrendin pussiin pilkkoo
-ryyppyfrendin pussiin pilkkoo
-ryyppyfrendin pussiin pilkkoo
-Ja siksi jouduin vankilaa-aa-aan/ryyppyfrendin pussiin pilkkoo saa-aa-aa
+Mi-mi-mi-minä asun Keravalla
+Siellä palvon suuren suurta saatanaa
+Mi-mi-mi-minä asun Keravallaa
+Siellä palvon suuren suurta,
+aina palvon suuren suurta
+ryyppyfrendit pilkoin pussiin,
+siksi jouduin suoraan vankilaa-aa-aan
