@@ -2,8 +2,8 @@
 title: Puuha Pete
 ---
 
-Keravalla siellä asun
-Keravalla tietenkin!
+Keravalla, SIELLÄ ASUN!
+Keravalla, TIETENKIN!
 Saatanaa palvon ja frendi myös
 Jatkoilla alkaa murhatyöt
 
